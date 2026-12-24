@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simple, transparent plans for every stage of your work.">
+  <title>Plans & Pricing</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <span class="eyebrow">SIMPLE, TRANSPARENT PRICING</span>
+      <h1>Choose the plan that<br><span>moves you forward.</span></h1>
+      <p>Start free, grow at your own pace, and upgrade when you're ready.</p>
+      <div class="billing" role="group" aria-label="Billing period">
+        <button class="billing-option active" id="monthly-button" type="button" aria-pressed="true">Monthly</button>
+        <button class="billing-option" id="yearly-button" type="button" aria-pressed="false">Yearly <span class="save-pill">Save 20%</span></button>
+      </div>
+    </header>
+
+    <section class="pricing-grid" aria-label="Pricing plans">
+      <article class="plan-card">
+        <div class="plan-top">
+          <span class="plan-icon starter-icon">✦</span>
+          <h2>Starter</h2>
+          <p class="plan-description">For trying things out and building a rhythm.</p>
+          <p class="price"><span class="currency">$</span><span class="amount" data-monthly="0" data-yearly="0">0</span><span class="period">/ month</span></p>
+          <p class="billing-note">Free forever</p>
+        </div>
+        <a class="cta secondary" href="#get-started">Get started</a>
+        <div class="feature-divider"></div>
+        <p class="feature-title">WHAT'S INCLUDED</p>
+        <ul>
+          <li>Up to 3 active projects</li>
+          <li>Basic task management</li>
+          <li>Community support</li>
+          <li>1 GB file storage</li>
+        </ul>
+      </article>
+
+      <article class="plan-card popular">
+        <div class="ribbon">POPULAR</div>
+        <div class="plan-top">
+          <span class="plan-icon pro-icon">✧</span>
+          <h2>Pro</h2>
+          <p class="plan-description">For focused teams ready to do their best work.</p>
+          <p class="price"><span class="currency">$</span><span class="amount" data-monthly="15" data-yearly="12">15</span><span class="period">/ month</span></p>
+          <p class="billing-note" data-note-monthly="Billed monthly" data-note-yearly="Billed $144 yearly">Billed monthly</p>
+        </div>
+        <a class="cta primary" href="#get-started">Start 14-day trial <span aria-hidden="true">→</span></a>
+        <div class="feature-divider"></div>
+        <p class="feature-title">EVERYTHING IN STARTER, PLUS</p>
+        <ul>
+          <li>Unlimited projects</li>
+          <li>Advanced team workflows</li>
+          <li>Priority email support</li>
+          <li>100 GB file storage</li>
+          <li>Usage insights & reports</li>
+        </ul>
+      </article>
+
+      <article class="plan-card">
+        <div class="ribbon value-ribbon">BEST VALUE</div>
+        <div class="plan-top">
+          <span class="plan-icon team-icon">◈</span>
+          <h2>Team</h2>
+          <p class="plan-description">For growing organizations that need more control.</p>
+          <p class="price"><span class="currency">$</span><span class="amount" data-monthly="29" data-yearly="23">29</span><span class="period">/ month</span></p>
+          <p class="billing-note" data-note-monthly="Billed monthly" data-note-yearly="Billed $276 yearly">Billed monthly</p>
+        </div>
+        <a class="cta secondary" href="#get-started">Choose Team</a>
+        <div class="feature-divider"></div>
+        <p class="feature-title">EVERYTHING IN PRO, PLUS</p>
+        <ul>
+          <li>Unlimited team members</li>
+          <li>Admin & access controls</li>
+          <li>Dedicated success support</li>
+          <li>1 TB shared storage</li>
+          <li>Custom team dashboards</li>
+        </ul>
+      </article>
+    </section>
+    <p class="footnote">All prices are illustrative and shown in USD. Yearly plans are billed annually.</p>
+  </main>
+</body>
+</html>
